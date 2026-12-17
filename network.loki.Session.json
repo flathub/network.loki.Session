@@ -45,8 +45,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.0/session-desktop-linux-amd64-1.19.0.deb",
-                    "sha256": "f6ed8de855745a701f7f03e2dee390b43cf5a319ead9283867b4a038218d3516",
+                    "url": "https://github.com/session-foundation/session-desktop/releases/download/v1.19.1/session-desktop-linux-amd64-1.19.1.deb",
+                    "sha256": "de4eace485b7809e6759b9848a3651d3f080dcca9ee1ef984c045b1b110f3219",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/session-foundation/session-desktop/releases/latest",
