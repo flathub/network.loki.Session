@@ -57,9 +57,13 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="1.19.2" date="2026-12-18">
+      <url type="details">https://github.com/session-foundation/session-desktop/releases/tag/v1.19.2</url>
+      <description></description>
+    </release>
     <release version="1.19.1" date="2026-12-17">
       <url type="details">https://github.com/session-foundation/session-desktop/releases/tag/v1.19.1</url>
-      <description></description>
+      <description/>
     </release>
     <release version="1.19.0" date="2026-12-14">
       <description/>
